@@ -1,0 +1,13 @@
+# Arquivos locais do editor e do sistema.
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
+
+# Capturas e registros gerados durante diagnosticos.
+*.pcap
+*.pcapng
+*.etl
+*.log
